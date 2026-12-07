@@ -1,0 +1,53 @@
+{
+  "name": "korean-court-auction",
+  "version": "1.0.0",
+  "description": "법원 경매 목록 검색, 사건 조회, 물건 사진, 신규·변경 피드를 제공하는 Node.js 라이브러리 | Search Korean court auctions: listings, case lookup, photos and change feed.",
+  "keywords": [
+    "korean",
+    "korea",
+    "court-auction",
+    "auction-search",
+    "foreclosure",
+    "법원경매",
+    "경매물건",
+    "경매검색",
+    "경매사건조회",
+    "부동산경매",
+    "경매정보",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/court_auction_search?utm_source=npm&utm_medium=lib&utm_campaign=korean-court-auction",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-court-auction.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-court-auction/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
