@@ -51,6 +51,10 @@ export interface GetCourtAuctionCaseInput {
 	case_no?: string;
 	/** 법원 이름 또는 법원 코드(`B` + 숫자 6자리)입니다. 이름은 공백을 무시하고 비교하며, 앞부분만 넣어도 법원이 하나로 정해지면 조회됩니다. 지원 이름(예: `인천지방법원 부천지원`)도 받습니다. 예: `서울중앙지방법원` */
 	court?: string;
+	/** `true`이면 물건 하나의 상세를 `items[].detail`로 함께 줍니다(회차별 최저가 이력, 매각결정기일, 목적물별 감정가·면적·PNU, 건물 층별 구조, 제시외 건물, 감정평가 요점, 최선순위 설정, 소멸되지 않는 권리 등). 상세를 함께 받으면 응답이 10초 이상 걸릴 수 있습니다. 요금은 같습니다. */
+	detail?: string;
+	/** `detail`로 상세를 받을 물건 번호입니다(1 이상). 생략하면 첫 물건의 상세를 줍니다. */
+	item_no?: number;
 }
 /** 경매 사건 조회 */
 export function getCourtAuctionCase(input: GetCourtAuctionCaseInput, options?: ApickOptions): Promise<ApickResponse>;
